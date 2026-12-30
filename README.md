@@ -8,6 +8,6 @@ I design and build products with AI agents, from understanding a user problem to
 
 - [AI Ops Kit](https://github.com/aleksandradovgopolova-boop/ai-ops-kit) — open-source workflows for AI-assisted product development.
 - [Dashboard Kit](https://github.com/aleksandradovgopolova-boop/dashboard-kit) — reusable components, examples and guidance for building dashboards.
-- [ZOE & ZERO](https://github.com/aleksandradovgopolova-boop/ai-product-quest) — a hands-on game about creating products with AI; currently a pilot.
+- [ZOE & ZERO](https://zoeandzero.online/) — a hands-on game about creating products with AI; currently a pilot.
 
 I share what has been built, the decisions behind it and what still needs to be tested.
